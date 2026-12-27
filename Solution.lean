@@ -5,6 +5,8 @@ module
    Single-file edition. Lean v4.37.1 and Mathlib v4.37.1.
    The final section collects the principal statements.
    Tools from Orchestration AI, Anthropic, OpenAI and Orly AI assisted the author. -/
+public import Mathlib.Data.Finset.CastCard
+public import Mathlib.Combinatorics.SimpleGraph.DegreeSum
 public import Mathlib.Analysis.SpecificLimits.Basic
 public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 public import Mathlib.Tactic.FieldSimp
