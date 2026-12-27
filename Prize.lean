@@ -1,4 +1,9 @@
-import Solution
+module
+
+import all Solution
+public import Solution
+
+public section
 
 open Filter Finset Support339
 open scoped Classical
